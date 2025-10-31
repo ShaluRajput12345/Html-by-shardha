@@ -1,0 +1,35 @@
+.cont{
+    height: 400vh;
+    width: 400vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.box{
+    height: 400px;
+    width: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 5px solid black;
+    background-color: aqua;
+    transition: all 3s linear 1s;   /* it is use for rotate smoothly */
+}
+.box:hover{
+    transform: rotate(360deg); /* here kitnae v degre likh sakete hai ex- 24deg, 45deg etc. */
+    transform: scale(2);         /* with the help of scale we incerease or decrease size */
+    transform: scale(0.5);
+    transform: rotate(-45deg);
+    /* if we use negative value it rotate anticlockwise.if we use positive value it rotate clockwise. */
+    transform: skew(45deg);
+    /* with the help of skew tilt the image */
+    transform: translate(2opx);
+    transform: translate(500px,500px);
+    /* means x direction mein or y direction mein move karna chate */
+    transform: translate(0px,-500px);
+    /* we use neagtive value in y direction in it move in top side. */
+    /* we use positive value in y direction in it move in bottom side. */
+}
+p{
+    font-size: 30px;
+}

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        .container{
+            height: 100vh;
+            width: 100vw;
+            background-color: beige;
+            border: 5px solid black;
+        }
+        .box{
+            height: 80px;
+            width: 350px;
+            background-color: rgb(69, 2, 255);
+            border-radius: 10px;
+            margin: 10px;
+            border: 3px solid black;
+            position: relative;
+            animation-name: rightmovement;
+            animation-duration: 5s;
+            animation-iteration-count: infinite;
+            animation-delay: 1s;
+            /* animation-timing-function: linear;
+            animation-direction: alternate;
+            animation-fill-mode: backwards; */
+            /* animation: 3s ease-in 1s 2 reverse both running slidein; */
+        }
+        @keyframes  rightmovement{
+            from {
+                top: 0;
+                left: o;
+            }
+            to {
+                top: 0;
+                left: 1200px;
+            }
+        }
+        .circle{
+            height: 100px;
+            width: 100px;
+            background-color: rgb(69, 2, 255);
+            border-radius: 50px;
+            margin: 10px;
+            border: 3px solid black;
+            position: relative;
+            top: 50%;
+            left: 40%;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+<div class="box">
+    <div class="circle">
+
+    </div>
+</div>
+    </div>
+</body>
+</html>

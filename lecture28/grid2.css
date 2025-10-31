@@ -1,0 +1,40 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    height: 100vh;
+    width: 100vw;
+}
+.contianer{
+    background-color: rgb(206, 128, 128);
+    height: 100%;
+    width: 100%;
+    border: 5px solid rgb(1, 1, 1);
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    grid-template-rows: repeat(4,1fr);
+    padding: 2rem;
+    gap: 1.4rem;
+    /* justify-items: end; */       /* vertcially shift hota hai */
+    /* align-items: end; */         /*horizantally shift hota hai */
+    /* place-items: center;*/       /*place item work on both horizantally,vertcially  shift hota hai */
+}
+.item{
+    height: 100px;
+    width: 100px;
+    background-color: rgb(239, 36, 36);
+    border: 5px solid white;
+    color: white;
+    display: flex;
+    /* justify-content: center; */
+    align-items: center;
+    font-size: 2rem;
+    justify-self: stretch;    /* this is on horizontal axis */
+    /* align-self: stretch;  */      /* this is on vertical axis */
+    /* place-self: center; */
+    /* place-self work on both verticl or horzintally */
+
+}
+

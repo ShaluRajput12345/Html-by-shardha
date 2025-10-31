@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+         .container{
+            background-color: aqua;
+            height: 500px;
+            width: 600px;
+            border: 5px dashed black;
+            display: flex;
+        }
+        .box1{
+            background-color: yellowgreen;
+            border: 5px solid rgb(237, 12, 12);
+            height: 50px;
+            width: 60px;
+        }
+        .box2{
+            background-color: rgb(116, 216, 134);
+            border: 5px solid rgb(250, 208, 0);
+            height: 50px;
+            width: 60px;
+        }
+        @media (min-width:640px)  {
+           .container{
+            flex-direction: row;
+           }
+        }
+        @media (max-width:640px){
+            .container{
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="box1">APPLE</div>
+        <div class="box2">BOLL</div>
+    </div>
+</body>
+</html>
